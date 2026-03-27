@@ -1,0 +1,11 @@
+# Block script execution in uploads directory
+Options -Indexes
+
+<FilesMatch "\.(php|phtml|php3|php4|php5|phar|pl|py|cgi|asp|aspx|jsp|sh|bat|cmd)$">
+    Require all denied
+</FilesMatch>
+
+# Prevent content-type sniffing
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+</IfModule>

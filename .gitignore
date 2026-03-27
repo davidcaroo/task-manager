@@ -1,0 +1,6 @@
+# Local environment secrets
+.env
+
+# User uploads and generated artifacts
+/uploads/*
+!/uploads/.htaccess
